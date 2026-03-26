@@ -1,0 +1,27 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">Smart Campus</string>
+    <string name="home">Home</string>
+    <string name="products">Products</string>
+    <string name="announcements">Announcements</string>
+    <string name="contact">Contact Us</string>
+    <string name="cart">Cart</string>
+    <string name="add_to_cart">Add to Cart</string>
+    <string name="view_cart">View Cart</string>
+    <string name="total">Total</string>
+    <string name="submit">Submit</string>
+    <string name="name">Name</string>
+    <string name="email">Email</string>
+    <string name="message">Message</string>
+    <string name="title">Title</string>
+    <string name="content">Content</string>
+    <string name="add_announcement">Add Announcement</string>
+    <string name="product_details">Product Details</string>
+    <string name="price">Price</string>
+    <string name="description">Description</string>
+    <string name="category">Category</string>
+    <string name="all">All</string>
+    <string name="electronics">Electronics</string>
+    <string name="stationery">Stationery</string>
+    <string name="accessories">Accessories</string>
+</resources>
